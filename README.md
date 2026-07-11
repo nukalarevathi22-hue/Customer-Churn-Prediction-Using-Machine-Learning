@@ -61,6 +61,3 @@ The project uses the **IBM Telco Customer Churn Dataset**, which contains custom
 
 The machine learning models successfully predict customer churn based on customer information. The project identifies important factors influencing churn and compares multiple algorithms to select the best-performing model. This helps businesses make data-driven customer retention decisions.
 
-## Business Impact
-
-This solution helps telecom companies identify customers who are likely to leave their services. By targeting high-risk customers with personalized retention strategies, organizations can improve customer loyalty, reduce churn rates, increase customer lifetime value, and maximize business revenue.
